@@ -28,7 +28,7 @@ This project is designed to be a learning tool for students, researchers, and ML
 
 > Screenshot: QKV projections, attention matrix, heatmap, real prediction
 
-![Transformer Visualizer Screenshot](Screenshot 2025-06-30 160834.png)
+![Transformer Visualizer Screenshot](Screenshot.png)
 
 ---
 
