@@ -1,30 +1,41 @@
-# Transformer Visualizer App
+# Transformer Attention Visualizer + LLM Integration
 
-*Automatically synced with your [v0.dev](https://v0.dev) deployments*
+An interactive web app to **visualize how Transformer models work under the hood**, including:
+- token embeddings,
+- Q/K/V projections,
+- scaled dot-product attention,
+- attention weights & heatmaps,
+- and **real next-token prediction** using **Cohere** or **Google PaLM** APIs.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/mutyamvnk-3443s-projects/v0-transformer-visualizer-app)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.dev-black?style=for-the-badge)](https://v0.dev/chat/projects/nuNFbudK4BC)
+This project is designed to be a learning tool for students, researchers, and ML enthusiasts to demystify how Transformers process language.
 
-## Overview
+---
 
-This repository will stay in sync with your deployed chats on [v0.dev](https://v0.dev).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.dev](https://v0.dev).
+## ✨ Features
 
-## Deployment
+- 🔠 **Token Embeddings**: Displays randomly initialized embeddings for each input token  
+- 🔁 **Q, K, V Projections**: Linear projection of embeddings into query, key, and value vectors  
+- 🎯 **Scaled Dot-Product Attention**: Step-by-step explanation with intermediate calculations  
+- 🧮 **Softmax Breakdown**: Detailed numeric breakdown of how softmax is applied per token  
+- 🌈 **Attention Heatmap**: Visualize attention weights between all token pairs  
+- 🧠 **Context Vector Computation**: Understand how each token attends to others  
+- 🔮 **Next-Word Prediction**: Choose from real predictions using Cohere or Google PaLM  
+- 💡 **Streamlit UI**: Clean, interactive web interface (run locally)
 
-Your project is live at:
+---
 
-**[https://vercel.com/mutyamvnk-3443s-projects/v0-transformer-visualizer-app](https://vercel.com/mutyamvnk-3443s-projects/v0-transformer-visualizer-app)**
+## 🧪 Demo
 
-## Build your app
+> Screenshot: QKV projections, attention matrix, heatmap, real prediction
 
-Continue building your app on:
+![Transformer Visualizer Screenshot](Screenshot 2025-06-30 160834.png)
 
-**[https://v0.dev/chat/projects/nuNFbudK4BC](https://v0.dev/chat/projects/nuNFbudK4BC)**
+---
 
-## How It Works
+## 🚀 Installation
 
-1. Create and modify your project using [v0.dev](https://v0.dev)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/yourusername/transformer-visualizer.git
+cd transformer-visualizer
