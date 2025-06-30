@@ -37,5 +37,5 @@ This project is designed to be a learning tool for students, researchers, and ML
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/transformer-visualizer.git
-cd transformer-visualizer
+git clone https://github.com/akhilkumar-dot/TransformerVisualizer.git
+cd TransformerVisualizer
